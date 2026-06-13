@@ -8,6 +8,306 @@ and the project aims to follow [Semantic Versioning](https://semver.org/spec/v2.
 independently).
 ## [Unreleased]
 
+## `faucet-stream` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-stream-v1.1.0...faucet-stream-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-source-mongodb-cdc, faucet-source-mysql-cdc, faucet-source-postgres-cdc, faucet-auth, faucet-lineage, faucet-transform-sql, faucet-common-bigquery, faucet-common-gcs, faucet-common-kafka, faucet-common-snowflake, faucet-source-rest, faucet-source-graphql, faucet-source-xml, faucet-source-grpc, faucet-source-kafka, faucet-source-postgres, faucet-source-mysql, faucet-source-mssql, faucet-source-gcs, faucet-source-s3, faucet-source-mongodb, faucet-source-redis, faucet-source-webhook, faucet-source-websocket, faucet-source-sqlite, faucet-source-csv, faucet-source-elasticsearch, faucet-source-parquet, faucet-source-bigquery, faucet-source-snowflake, faucet-sink-bigquery, faucet-sink-postgres, faucet-sink-jsonl, faucet-sink-snowflake, faucet-sink-mysql, faucet-sink-sqlite, faucet-sink-mssql, faucet-sink-gcs, faucet-sink-s3, faucet-sink-mongodb, faucet-sink-redis, faucet-sink-csv, faucet-sink-elasticsearch, faucet-sink-http, faucet-sink-kafka, faucet-sink-stdout, faucet-sink-parquet, faucet-sink-iceberg, faucet-state-redis, faucet-state-postgres
+
+## `faucet-state-postgres` — [1.0.3](https://github.com/PawanSikawat/faucet-stream/compare/faucet-state-postgres-v1.0.2...faucet-state-postgres-v1.0.3) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-state-redis` — [1.0.3](https://github.com/PawanSikawat/faucet-stream/compare/faucet-state-redis-v1.0.2...faucet-state-redis-v1.0.3) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-iceberg` — [1.0.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-iceberg-v1.0.0...faucet-sink-iceberg-v1.0.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-parquet` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-parquet-v1.1.0...faucet-sink-parquet-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-stdout` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-stdout-v1.1.0...faucet-sink-stdout-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-kafka` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-kafka-v1.1.0...faucet-sink-kafka-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-kafka
+
+## `faucet-sink-http` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-http-v1.1.0...faucet-sink-http-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-elasticsearch` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-elasticsearch-v1.1.0...faucet-sink-elasticsearch-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-elasticsearch
+
+## `faucet-sink-csv` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-csv-v1.1.0...faucet-sink-csv-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-redis` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-redis-v1.1.0...faucet-sink-redis-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-mongodb` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-mongodb-v1.1.0...faucet-sink-mongodb-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-s3` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-s3-v1.1.0...faucet-sink-s3-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-gcs` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-gcs-v1.1.0...faucet-sink-gcs-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-gcs, faucet-source-gcs
+
+## `faucet-sink-mssql` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-mssql-v1.1.0...faucet-sink-mssql-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-mssql
+
+## `faucet-sink-sqlite` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-sqlite-v1.1.0...faucet-sink-sqlite-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-core
+
+## `faucet-sink-mysql` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-mysql-v1.1.0...faucet-sink-mysql-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-snowflake` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-snowflake-v1.1.0...faucet-sink-snowflake-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-snowflake
+
+## `faucet-sink-jsonl` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-jsonl-v1.1.0...faucet-sink-jsonl-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-postgres` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-postgres-v1.1.0...faucet-sink-postgres-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-sink-bigquery` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-sink-bigquery-v1.1.0...faucet-sink-bigquery-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-bigquery
+
+## `faucet-source-snowflake` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-snowflake-v1.1.0...faucet-source-snowflake-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-snowflake
+
+## `faucet-source-bigquery` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-bigquery-v1.1.0...faucet-source-bigquery-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-bigquery
+
+## `faucet-source-parquet` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-parquet-v1.1.0...faucet-source-parquet-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-elasticsearch` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-elasticsearch-v1.1.0...faucet-source-elasticsearch-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-elasticsearch
+
+## `faucet-source-csv` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-csv-v1.1.0...faucet-source-csv-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-sqlite` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-sqlite-v1.1.0...faucet-source-sqlite-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-websocket` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-websocket-v1.1.0...faucet-source-websocket-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-webhook` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-webhook-v1.1.0...faucet-source-webhook-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-redis` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-redis-v1.1.0...faucet-source-redis-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-mongodb` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-mongodb-v1.1.0...faucet-source-mongodb-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-s3` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-s3-v1.1.0...faucet-source-s3-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-gcs` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-gcs-v1.1.0...faucet-source-gcs-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-gcs
+
+## `faucet-source-mssql` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-mssql-v1.1.0...faucet-source-mssql-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-mssql
+
+## `faucet-source-mysql` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-mysql-v1.1.0...faucet-source-mysql-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-postgres` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-postgres-v1.1.0...faucet-source-postgres-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-kafka` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-kafka-v1.1.0...faucet-source-kafka-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core, faucet-common-kafka
+
+## `faucet-source-grpc` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-grpc-v1.1.0...faucet-source-grpc-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-xml` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-xml-v1.1.0...faucet-source-xml-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-graphql` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-graphql-v1.1.0...faucet-source-graphql-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-source-rest` — [1.1.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-source-rest-v1.1.0...faucet-source-rest-v1.1.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-common-mssql` — [1.0.3](https://github.com/PawanSikawat/faucet-stream/compare/faucet-common-mssql-v1.0.2...faucet-common-mssql-v1.0.3) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-common-snowflake` — [1.0.2](https://github.com/PawanSikawat/faucet-stream/compare/faucet-common-snowflake-v1.0.1...faucet-common-snowflake-v1.0.2) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-common-kafka` — [1.0.2](https://github.com/PawanSikawat/faucet-stream/compare/faucet-common-kafka-v1.0.1...faucet-common-kafka-v1.0.2) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-common-gcs` — [1.0.2](https://github.com/PawanSikawat/faucet-stream/compare/faucet-common-gcs-v1.0.1...faucet-common-gcs-v1.0.2) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-common-elasticsearch` — [1.0.2](https://github.com/PawanSikawat/faucet-stream/compare/faucet-common-elasticsearch-v1.0.1...faucet-common-elasticsearch-v1.0.2) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-common-bigquery` — [1.0.2](https://github.com/PawanSikawat/faucet-stream/compare/faucet-common-bigquery-v1.0.1...faucet-common-bigquery-v1.0.2) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-transform-sql` — [1.0.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-transform-sql-v1.0.0...faucet-transform-sql-v1.0.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-lineage` — [1.0.1](https://github.com/PawanSikawat/faucet-stream/compare/faucet-lineage-v1.0.0...faucet-lineage-v1.0.1) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
+## `faucet-auth` — [1.0.2](https://github.com/PawanSikawat/faucet-stream/compare/faucet-auth-v1.0.1...faucet-auth-v1.0.2) - 2026-06-13
+
+### Miscellaneous
+
+- Updated the following local packages: faucet-core
+
 ## `faucet-cli` — [1.1.0](https://github.com/PawanSikawat/faucet-stream/compare/faucet-cli-v1.0.1...faucet-cli-v1.1.0) - 2026-06-12
 
 ### Bug Fixes
